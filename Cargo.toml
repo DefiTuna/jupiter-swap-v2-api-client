@@ -1,0 +1,21 @@
+[package]
+name = "jupiter-swap-v2-api-client"
+version = "1.0.0"
+description = "Jupiter Swap V2 API rust client"
+license = "Apache-2.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+thiserror = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json"] }
+base64 = "0.22"
+rust_decimal = "1.36"
+
+# Solana
+solana-program = { version = "^2.2" }
+solana-pubkey = { version = "^2.2" }
+solana-account-decoder = { version = "^2.2" }
+
